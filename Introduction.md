@@ -2,6 +2,7 @@ Team no-10
 
 Name: Trupti . C . Kadapatti
 Team members name:1.Shusma R
+
 2.pavithra
 
 Hobbies- reading books, playing chess, drawing, painting,sketching.
